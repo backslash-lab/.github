@@ -4,15 +4,15 @@
 
 ### Bespoke enterprise systems, built to run the business.
 
-[backslashlab.co](https://www.backslashlab.co) · [hello@backslashlab.co](mailto:hello@backslashlab.co) · Malé, Maldives
+<p>
+  <a href="https://www.backslashlab.co"><img src="https://img.shields.io/badge/backslashlab.co-FF5F1F?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik03LjIgNi4yIEwxMi42IDEwLjQgTDE3LjggMTYuOCBMMTEuNCAxMi42IFoiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt="backslashlab.co"></a>
+  <a href="mailto:hello@backslashlab.co"><img src="https://img.shields.io/badge/hello@backslashlab.co-6A655C?style=flat-square&logo=maildotru&logoColor=white" alt="hello@backslashlab.co"></a>
+  <a href="https://www.bolthr.app"><img src="https://img.shields.io/badge/BoltHR-9333EA?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEzLjUgMS41IDQuNSAxMy41aDYuMmwtMS43IDkgOS0xMmgtNi4yeiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==" alt="BoltHR"></a>
+  <a href="https://www.linkedin.com/company/backslash-lab"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iNCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjUiIHk9IjkuNSIgd2lkdGg9IjMuMiIgaGVpZ2h0PSI5LjUiIGZpbGw9IiMwQTY2QzIiLz48Y2lyY2xlIGN4PSI2LjYiIGN5PSI2LjIiIHI9IjEuOSIgZmlsbD0iIzBBNjZDMiIvPjxwYXRoIGQ9Ik0xMC42IDkuNWgzLjF2MS40Yy41LS45IDEuNy0xLjcgMy4zLTEuNyAyLjkgMCAzLjUgMS45IDMuNSA0LjRWMTloLTMuMnYtNC43YzAtMS4yLS4xLTIuNi0xLjctMi42cy0xLjkgMS4yLTEuOSAyLjVWMTloLTMuMXoiIGZpbGw9IiMwQTY2QzIiLz48L3N2Zz4=" alt="LinkedIn"></a>
+</p>
 
 We build platforms, internal tools, mobile apps and AI for organisations whose work doesn't fit
 off-the-shelf software, shaped around how the business already runs rather than the other way round.
-
-<p>
-  <a href="https://www.bolthr.app"><img src="https://img.shields.io/badge/BoltHR-9333EA?style=flat-square" alt="BoltHR"></a>
-  <a href="https://www.linkedin.com/company/backslash-lab"><img src="https://img.shields.io/badge/LinkedIn-15130F?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
 
 ## What we do
 
@@ -24,6 +24,15 @@ off-the-shelf software, shaped around how the business already runs rather than 
 | **04 · Support & Scaling** | We stay on after launch: monitoring and hardening, performance, ongoing feature work, team augmentation and SLAs. |
 
 ## BoltHR - Our flagship product
+
+<p>
+<a href="https://www.bolthr.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bolthr-logo-on-dark.svg">
+    <img src="./assets/bolthr-logo-on-light.svg" alt="BoltHR" height="40">
+  </picture>
+</a>
+</p>
 
 [**BoltHR**](https://www.bolthr.app) is a multi-tenant HR platform covering the whole employee lifecycle,
 from recruitment to payroll, for organisations that have outgrown spreadsheets and generic software.
@@ -37,19 +46,21 @@ Web console, mobile app and attendance devices all run on the same platform.
 - **Performance**: evaluation builders, assignment tracking, analytics
 - **Security & Control**: two-step verification, SSO, audit logs, read-only support impersonation
 
+<a href="https://www.bolthr.app"><img src="./assets/bolthr-preview.jpg" alt="BoltHR on the web and on the phone: attendance, leave and payroll" width="100%"></a>
+
 ## Tech we love
 
 <p>
-  <img src="https://img.shields.io/badge/Next.js-15130F?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/React_Native-15130F?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
-  <img src="https://img.shields.io/badge/Expo-15130F?style=for-the-badge&logo=expo&logoColor=white" alt="Expo">
-  <img src="https://img.shields.io/badge/Swift-15130F?style=for-the-badge&logo=swift&logoColor=F05138" alt="Swift">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-15130F?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Python-15130F?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python">
-  <img src="https://img.shields.io/badge/Django-15130F?style=for-the-badge&logo=django&logoColor=white" alt="Django">
-  <img src="https://img.shields.io/badge/Payload_CMS-15130F?style=for-the-badge&logo=payloadcms&logoColor=white" alt="Payload CMS">
-  <img src="https://img.shields.io/badge/Supabase-15130F?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase">
-  <img src="https://img.shields.io/badge/Docker-15130F?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker">
+  <img src="https://img.shields.io/badge/Next.js-EFEDE4?style=for-the-badge&logo=nextdotjs&logoColor=000000" alt="Next.js">
+  <img src="https://img.shields.io/badge/React_Native-EFEDE4?style=for-the-badge&logo=react&logoColor=087EA4" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-EFEDE4?style=for-the-badge&logo=expo&logoColor=000020" alt="Expo">
+  <img src="https://img.shields.io/badge/Swift-EFEDE4?style=for-the-badge&logo=swift&logoColor=F05138" alt="Swift">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-EFEDE4?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Python-EFEDE4?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
+  <img src="https://img.shields.io/badge/Django-EFEDE4?style=for-the-badge&logo=django&logoColor=092E20" alt="Django">
+  <img src="https://img.shields.io/badge/Payload_CMS-EFEDE4?style=for-the-badge&logo=payloadcms&logoColor=000000" alt="Payload CMS">
+  <img src="https://img.shields.io/badge/Supabase-EFEDE4?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase">
+  <img src="https://img.shields.io/badge/Docker-EFEDE4?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker">
 </p>
 
 <br>
