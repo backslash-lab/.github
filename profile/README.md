@@ -1,5 +1,8 @@
 <a href="https://www.backslashlab.co">
-  <img src="./assets/banner.png" alt="Backslash Lab: software built around how people actually work. Malé, Maldives." width="100%">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/banner-mobile.png">
+    <img src="./assets/banner.png" alt="Backslash Lab: software built around how people actually work. Malé, Maldives." width="100%">
+  </picture>
 </a>
 
 ### Bespoke enterprise systems, built to run the business.
@@ -11,17 +14,17 @@
   <a href="https://www.linkedin.com/company/backslash-lab"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iNCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjUiIHk9IjkuNSIgd2lkdGg9IjMuMiIgaGVpZ2h0PSI5LjUiIGZpbGw9IiMwQTY2QzIiLz48Y2lyY2xlIGN4PSI2LjYiIGN5PSI2LjIiIHI9IjEuOSIgZmlsbD0iIzBBNjZDMiIvPjxwYXRoIGQ9Ik0xMC42IDkuNWgzLjF2MS40Yy41LS45IDEuNy0xLjcgMy4zLTEuNyAyLjkgMCAzLjUgMS45IDMuNSA0LjRWMTloLTMuMnYtNC43YzAtMS4yLS4xLTIuNi0xLjctMi42cy0xLjkgMS4yLTEuOSAyLjVWMTloLTMuMXoiIGZpbGw9IiMwQTY2QzIiLz48L3N2Zz4=" alt="LinkedIn"></a>
 </p>
 
-We build platforms, internal tools, mobile apps and AI for organisations whose work doesn't fit
-off-the-shelf software, shaped around how the business already runs rather than the other way round.
+We build platforms, internal tools, mobile apps and AI for organisations whose work doesn't fit off-the-shelf software, shaped around how the business already runs rather than the other way round.
 
 ## What we do
 
-| Service | What it covers |
-|---|---|
-| **01 · Enterprise Platforms** | Large-scale platforms and internal systems: permissions, workflows and approvals, API and system integration, data models and reporting. |
-| **02 · AI Transformation** | AI built into how the business runs: workflow automation, assistants, document and data extraction, model integration and evaluation. |
-| **03 · Mobile Applications** | Native iOS and Android and cross-platform apps that take enterprise systems to the field, including offline-first tools and enterprise distribution. |
-| **04 · Support & Scaling** | We stay on after launch: monitoring and hardening, performance, ongoing feature work, team augmentation and SLAs. |
+**01 · Enterprise Platforms**<br>Large-scale platforms and internal systems: permissions, workflows and approvals, API and system integration, data models and reporting.
+
+**02 · AI Transformation**<br>AI built into how the business runs: workflow automation, assistants, document and data extraction, model integration and evaluation.
+
+**03 · Mobile Applications**<br>Native iOS and Android and cross-platform apps that take enterprise systems to the field, including offline-first tools and enterprise distribution.
+
+**04 · Support & Scaling**<br>We stay on after launch: monitoring and hardening, performance, ongoing feature work, team augmentation and SLAs.
 
 ## BoltHR - Our flagship product
 
@@ -34,9 +37,7 @@ off-the-shelf software, shaped around how the business already runs rather than 
 </a>
 </p>
 
-[**BoltHR**](https://www.bolthr.app) is a multi-tenant HR platform covering the whole employee lifecycle,
-from recruitment to payroll, for organisations that have outgrown spreadsheets and generic software.
-Web console, mobile app and attendance devices all run on the same platform.
+[**BoltHR**](https://www.bolthr.app) is a multi-tenant HR platform covering the whole employee lifecycle, from recruitment to payroll, for organisations that have outgrown spreadsheets and generic software. Web console, mobile app and attendance devices all run on the same platform.
 
 - **Org & People**: employee records, org charts, smart groups, bulk updates
 - **Attendance & Scheduling**: shift scheduling, geofenced check-in, face enrolment
@@ -46,7 +47,12 @@ Web console, mobile app and attendance devices all run on the same platform.
 - **Performance**: evaluation builders, assignment tracking, analytics
 - **Security & Control**: two-step verification, SSO, audit logs, read-only support impersonation
 
-<a href="https://www.bolthr.app"><img src="./assets/bolthr-preview.jpg" alt="BoltHR on the web and on the phone: attendance, leave and payroll" width="100%"></a>
+<a href="https://www.bolthr.app">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/bolthr-card-mobile.png">
+    <img src="./assets/bolthr-card.png" alt="BoltHR: HR on the web and in your pocket. The web dashboard beside a phone checking a site manager in by face." width="100%">
+  </picture>
+</a>
 
 ## Tech we love
 
@@ -66,7 +72,10 @@ Web console, mobile app and attendance devices all run on the same platform.
 <br>
 
 <a href="mailto:hello@backslashlab.co">
-  <img src="./assets/footer.png" alt="Have something that needs building? Tell us what you're trying to solve. We'll tell you if we're the right lab for it. Email hello@backslashlab.co" width="100%">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/footer-mobile.png">
+    <img src="./assets/footer.png" alt="Have something that needs building? Tell us what you're trying to solve. We'll tell you if we're the right lab for it. Email hello@backslashlab.co" width="100%">
+  </picture>
 </a>
 
 <sub>Backslash Lab Pvt Ltd · Malé, Maldives · <a href="mailto:hello@backslashlab.co">hello@backslashlab.co</a></sub>
