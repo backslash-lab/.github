@@ -2,17 +2,16 @@
   <img src="./assets/banner.png" alt="Backslash Lab: software built around how people actually work. Malé, Maldives." width="100%">
 </a>
 
-<br>
+### Bespoke enterprise systems, built to run the business.
 
-We build **bespoke enterprise systems** for organisations whose work doesn't fit off-the-shelf software:
-platforms, internal tools, mobile apps and AI, shaped around how the business already runs rather than
-the other way round.
+[backslashlab.co](https://www.backslashlab.co) · [hello@backslashlab.co](mailto:hello@backslashlab.co) · Malé, Maldives
+
+We build platforms, internal tools, mobile apps and AI for organisations whose work doesn't fit
+off-the-shelf software, shaped around how the business already runs rather than the other way round.
 
 <p>
-  <a href="https://www.backslashlab.co"><img src="https://img.shields.io/badge/backslashlab.co-FF5F1F?style=flat-square&logoColor=white" alt="Website"></a>
   <a href="https://www.bolthr.app"><img src="https://img.shields.io/badge/BoltHR-9333EA?style=flat-square" alt="BoltHR"></a>
   <a href="https://www.linkedin.com/company/backslash-lab"><img src="https://img.shields.io/badge/LinkedIn-15130F?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:hello@backslashlab.co"><img src="https://img.shields.io/badge/hello@backslashlab.co-15130F?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
 
 ## What we do
