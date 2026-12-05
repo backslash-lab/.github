@@ -24,7 +24,7 @@ the other way round.
 | **03 · Mobile Applications** | Native iOS and Android and cross-platform apps that take enterprise systems to the field, including offline-first tools and enterprise distribution. |
 | **04 · Support & Scaling** | We stay on after launch: monitoring and hardening, performance, ongoing feature work, team augmentation and SLAs. |
 
-## Our product: BoltHR
+## BoltHR - Our flagship product
 
 [**BoltHR**](https://www.bolthr.app) is a multi-tenant HR platform covering the whole employee lifecycle,
 from recruitment to payroll, for organisations that have outgrown spreadsheets and generic software.
