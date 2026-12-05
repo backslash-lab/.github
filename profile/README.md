@@ -1,7 +1,7 @@
 <a href="https://www.backslashlab.co">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/banner-mobile.png">
-    <img src="./assets/banner.png" alt="Backslash Lab: software built around how people actually work. Malé, Maldives." width="100%">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/backslash-lab/.github/main/profile/assets/banner-mobile.png">
+    <img src="https://raw.githubusercontent.com/backslash-lab/.github/main/profile/assets/banner.png" alt="Backslash Lab: software built around how people actually work. Malé, Maldives." width="100%">
   </picture>
 </a>
 
@@ -31,8 +31,8 @@ We build platforms, internal tools, mobile apps and AI for organisations whose w
 <p>
 <a href="https://www.bolthr.app">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/bolthr-logo-on-dark.svg">
-    <img src="./assets/bolthr-logo-on-light.svg" alt="BoltHR" height="40">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/backslash-lab/.github/main/profile/assets/bolthr-logo-on-dark.svg">
+    <img src="https://raw.githubusercontent.com/backslash-lab/.github/main/profile/assets/bolthr-logo-on-light.svg" alt="BoltHR" height="40">
   </picture>
 </a>
 </p>
@@ -49,8 +49,8 @@ We build platforms, internal tools, mobile apps and AI for organisations whose w
 
 <a href="https://www.bolthr.app">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/bolthr-card-mobile.png">
-    <img src="./assets/bolthr-card.png" alt="BoltHR: HR on the web and in your pocket. The web dashboard beside a phone checking a site manager in by face." width="100%">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/backslash-lab/.github/main/profile/assets/bolthr-card-mobile.png">
+    <img src="https://raw.githubusercontent.com/backslash-lab/.github/main/profile/assets/bolthr-card.png" alt="BoltHR: HR on the web and in your pocket. The web dashboard beside a phone checking a site manager in by face." width="100%">
   </picture>
 </a>
 
@@ -73,8 +73,8 @@ We build platforms, internal tools, mobile apps and AI for organisations whose w
 
 <a href="mailto:hello@backslashlab.co">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/footer-mobile.png">
-    <img src="./assets/footer.png" alt="Have something that needs building? Tell us what you're trying to solve. We'll tell you if we're the right lab for it. Email hello@backslashlab.co" width="100%">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/backslash-lab/.github/main/profile/assets/footer-mobile.png">
+    <img src="https://raw.githubusercontent.com/backslash-lab/.github/main/profile/assets/footer.png" alt="Have something that needs building? Tell us what you're trying to solve. We'll tell you if we're the right lab for it. Email hello@backslashlab.co" width="100%">
   </picture>
 </a>
 
